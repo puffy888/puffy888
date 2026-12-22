@@ -48,15 +48,6 @@ https://gentoo888.github.io/mevicta/
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=white)
 don't larp
 
-## Featured Projects
-[![LinuxHelper](https://github-readme-stats.vercel.app/api/pin/?username=gentoo888&repo=LinuxHelper&theme=github_dark)](https://github.com/gentoo888/LinuxHelper)
-[![GİKAL Wortmeister](https://github-readme-stats.vercel.app/api/pin/?username=gentoo888&repo=wortmeister&theme=github_dark)](https://github.com/gentoo888/wortmeister)
-
-## GitHub Stats
-![Stats](https://github-readme-stats.vercel.app/api?username=gentoo888&show_icons=true&theme=github_dark)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=gentoo888&layout=compact&theme=github_dark)
-<p>(Idk why the stats don't show some of the languages I use)</p>
-
 **Get in touch:** Send me an email or:
 ![](https://dcbadge.limes.pink/api/shield/1263877360869052460)
 <h1>All commits signed with GPG are cryptographically verified and represent my own authored work.</h1>
