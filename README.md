@@ -13,4 +13,5 @@ https://puffy888.github.io/mevicta/
 
 **Get in touch:** Send me an email or:
 ![](https://dcbadge.limes.pink/api/shield/1263877360869052460)
+(If possible, I'd appreciate it if you could send an email, as I'm not usually online on Discord)
 <h1>All commits signed with GPG are cryptographically verified and represent my own authored work.</h1>
