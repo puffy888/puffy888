@@ -10,7 +10,7 @@
 - I like learning low level concepts and customizing my Linux setup.
 
 ## My Potfolio Website
-https://gentoo888.github.io/mevicta/
+https://puffy888.github.io/mevicta/
 
 **Get in touch:** Send me an email or:
 ![](https://dcbadge.limes.pink/api/shield/1263877360869052460)
