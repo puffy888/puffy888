@@ -1,4 +1,4 @@
-# I'm Mete
+# It's Mete
 
 - I like building tools that solve real-world problems 
 - 16 y/o student from Türkiye 🇹🇷
