@@ -1,13 +1,12 @@
 # It's Mete
 
-- I like building tools that solve real-world problems 
 - 16 y/o student from Türkiye 🇹🇷
-- goal: be an embedded security dev (and enjoy doing it :D)
+- goal: be an embedded security dev in 🇯🇵 (and enjoy doing it :D)
 - OpenBSD user
-- Solo developer
-- I avoid social media to stay focused (YouTube only for coding stuff)
-- I am not so online because the school jobs are so much, but I am still trying my best
-- I like learning low level concepts and customizing my Linux setup.
+- Solo
+- I avoid social media to stay focused (YouTube only for technical stuff)
+- I am not so active because the school jobs are so much, but I am still trying my best
+- I like learning low level concepts and messing with them
 
 ## My Potfolio Website
 https://puffy888.github.io/mevicta/
